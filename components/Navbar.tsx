@@ -23,9 +23,10 @@ export default function Navbar() {
 
         <nav className="hidden md:flex gap-8 text-sm font-medium">
           <a href="#">Home</a>
-          <a href="#">About</a>
-          <a href="#">Products</a>
-          <a href="#">Export Markets</a>
+          <a href="#">About Us</a>
+          <a href="#">Therapeutic Areas</a>
+          <a href="#">Contract Manufacturing</a>
+          <a href="#">Global Presence</a>
           <a href="#">Contact</a>
         </nav>
 

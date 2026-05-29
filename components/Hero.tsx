@@ -52,16 +52,16 @@ export default function Hero() {
                   1000+
                 </h3>
                 <p className="text-slate-400 text-sm">
-                  Products
+                  Formulations
                 </p>
               </div>
 
               <div>
                 <h3 className="text-3xl font-bold text-emerald-400">
-                  25+
+                  Global
                 </h3>
                 <p className="text-slate-400 text-sm">
-                  Countries
+                  Markets
                 </p>
               </div>
 
