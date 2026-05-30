@@ -19,7 +19,7 @@ export default function Hero() {
               WHO GMP • EU GMP • PIC/S GMP Certified Manufacturing
             </div>
 
-            <h1 className="text-5xl lg:text-7xl font-bold leading-tight mb-8">
+            <h1 className="text-6xl lg:text-7xl font-bold leading-tight mb-8">
               Global Pharmaceutical
               <span className="block text-emerald-400">
                 Manufacturing &
@@ -36,11 +36,11 @@ export default function Hero() {
             <div className="flex flex-wrap gap-4 mb-12">
 
               <button className="bg-emerald-500 hover:bg-emerald-600 px-8 py-4 rounded-xl font-semibold transition">
-                Download Catalogue
+                Download Product Catalogue
               </button>
 
               <button className="border border-white/20 hover:bg-white/10 px-8 py-4 rounded-xl font-semibold transition">
-                Contact Export Team
+                Request Business Proposal
               </button>
 
             </div>

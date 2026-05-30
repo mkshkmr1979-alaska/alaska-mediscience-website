@@ -1,21 +1,46 @@
 import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
+import WhyChooseUs from "../components/WhyChooseUs";
 import Certifications from "../components/Certifications";
+import DosageForms from "../components/DosageForms";
 import TherapeuticAreas from "../components/TherapeuticAreas";
-import ExportMarkets from "../components/ExportMarkets";
+import GlobalPresence from "../components/GlobalPresence";
 import ContactSection from "../components/ContactSection";
 import Footer from "../components/Footer";
+import WhatsAppButton from "../components/WhatsAppButton";
+import CompanyHighlights from "../components/CompanyHighlights";
+import VisionMission from "../components/VisionMission";
 
 export default function Home() {
   return (
     <>
       <Navbar />
-      <Hero />
-      <Certifications />
-      <TherapeuticAreas />
-      <ExportMarkets />
-      <ContactSection />
+
+      <main>
+
+        <Hero />
+
+        <CompanyHighlights />
+
+        <WhyChooseUs />
+
+        <Certifications />
+
+        <DosageForms />
+
+        <TherapeuticAreas />
+
+        <GlobalPresence />
+
+        <VisionMission />
+
+        <ContactSection />
+
+      </main>
+
       <Footer />
+
+      <WhatsAppButton />
     </>
   );
 }
