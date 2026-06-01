@@ -66,8 +66,8 @@ export default function Hero() {
               </div>
 
               <div>
-                <h3 className="text-3xl font-bold text-emerald-400">
-                  WHO
+                <h3 className="text-2xl font-bold text-emerald-400">
+                  WHO & EU
                 </h3>
                 <p className="text-slate-400 text-sm">
                   GMP Standards
