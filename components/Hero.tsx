@@ -8,16 +8,12 @@ export default function Hero() {
         <div className="absolute bottom-20 right-20 h-72 w-72 rounded-full bg-blue-400 blur-3xl"></div>
       </div>
 
-      <div className="relative max-w-7xl mx-auto px-6 py-24 lg:py-36">
+      <div className="relative max-w-7xl mx-auto px-6 py-24 lg:py-30">
 
         <div className="grid lg:grid-cols-2 gap-16 items-center">
 
           {/* LEFT SIDE */}
           <div>
-
-            <div className="inline-flex items-center rounded-full border border-emerald-400/30 bg-emerald-500/10 px-4 py-2 text-sm mb-8">
-              WHO GMP • EU GMP • PIC/S GMP Certified Manufacturing
-            </div>
 
             <h1 className="text-6xl lg:text-7xl font-bold leading-tight mb-8">
               Global Pharmaceutical
