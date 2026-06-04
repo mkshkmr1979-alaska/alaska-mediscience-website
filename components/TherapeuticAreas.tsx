@@ -77,7 +77,9 @@ export default function TherapeuticAreas() {
   ];
 
   return (
-    <section className="py-24 bg-white">
+    <section 
+    id="therapeutic-areas"
+    className="py-24 bg-white">
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-16">
           <span className="inline-block bg-emerald-100 text-emerald-800 px-4 py-2 rounded-full text-sm font-medium mb-4">

@@ -5,29 +5,18 @@ export default function ContactSection() {
 
         <div className="text-center mb-16">
 
-          <span className="inline-block bg-emerald-100 text-emerald-700 px-4 py-2 rounded-full text-sm font-medium mb-4">
-            Contact & RFQ
+          <span className="inline-block bg-emerald-100 text-emerald-700 px-8 py-2 rounded-full text-md font-bold large mb-4">
+            Contact Us
           </span>
 
-          <h2 className="text-5xl font-bold text-slate-900 mb-6">
-            Request a Business Proposal
-          </h2>
-
-          <p className="max-w-3xl mx-auto text-slate-600 text-lg">
-            Looking for a reliable pharmaceutical manufacturing and export
-            partner? Contact our team for quotations, product catalogues,
-            private label opportunities and contract manufacturing solutions.
-          </p>
-
+        
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-12">
+        <div className="grid lg:grid-cols-1 gap-4">
 
-          {/* Left Side */}
+                   <div className="bg-white rounded-2xl p-10 shadow-sm border">
 
-          <div className="bg-white rounded-3xl p-10 shadow-sm border">
-
-            <h3 className="text-2xl font-bold mb-8 text-slate-900">
+            <h3 className="text-2xl font-bold mb-6 text-slate-900">
               Alaska Mediscience Private Limited
             </h3>
 
@@ -95,69 +84,7 @@ export default function ContactSection() {
 
           </div>
 
-          {/* Right Side Form */}
-
-          <div className="bg-white rounded-3xl p-10 shadow-sm border">
-
-            <h3 className="text-2xl font-bold mb-8">
-              Request Quotation
-            </h3>
-
-            <form className="space-y-5">
-
-              <input
-                type="text"
-                placeholder="Full Name"
-                className="w-full border rounded-xl p-4"
-              />
-
-              <input
-                type="text"
-                placeholder="Company Name"
-                className="w-full border rounded-xl p-4"
-              />
-
-              <input
-                type="text"
-                placeholder="Country"
-                className="w-full border rounded-xl p-4"
-              />
-
-              <input
-                type="email"
-                placeholder="Business Email"
-                className="w-full border rounded-xl p-4"
-              />
-
-              <input
-                type="text"
-                placeholder="Phone / WhatsApp"
-                className="w-full border rounded-xl p-4"
-              />
-
-              <input
-                type="text"
-                placeholder="Product Requirement"
-                className="w-full border rounded-xl p-4"
-              />
-
-              <textarea
-                rows={5}
-                placeholder="Tell us about your requirements..."
-                className="w-full border rounded-xl p-4"
-              />
-
-              <button
-                type="submit"
-                className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-4 rounded-xl transition"
-              >
-                Request Business Proposal
-              </button>
-
-            </form>
-
-          </div>
-
+         
         </div>
 
       </div>

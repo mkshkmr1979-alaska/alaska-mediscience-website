@@ -15,6 +15,10 @@ export default function Hero() {
           {/* LEFT SIDE */}
           <div>
 
+            <div className="inline-flex items-center rounded-full border border-emerald-400/30 bg-emerald-500/10 px-4 py-2 text-sm mb-8">
+              WHO GMP • EU GMP • PIC/S GMP Certified Manufacturing
+            </div>
+
             <h1 className="text-6xl lg:text-7xl font-bold leading-tight mb-8">
               Global Pharmaceutical
               <span className="block text-emerald-400">

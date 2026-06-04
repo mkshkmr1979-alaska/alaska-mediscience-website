@@ -1,6 +1,6 @@
 import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
-import WhyChooseUs from "../components/WhyChooseUs";
+import WhyChooseUs from "../components/WhyChooseAlaska";
 import Certifications from "../components/Certifications";
 import DosageForms from "../components/DosageForms";
 import TherapeuticAreas from "../components/TherapeuticAreas";
@@ -10,6 +10,9 @@ import Footer from "../components/Footer";
 import WhatsAppButton from "../components/WhatsAppButton";
 import CompanyHighlights from "../components/CompanyHighlights";
 import VisionMission from "../components/VisionMission";
+import TrustedWorldwide from "@/components/TrustedWorldwide";
+import WhyChooseAlaska from "@/components/WhyChooseAlaska";
+import RFQForm from "@/components/RFQForm";
 
 export default function Home() {
   return (
@@ -20,9 +23,11 @@ export default function Home() {
 
         <Hero />
 
-        <CompanyHighlights />
+        <TrustedWorldwide />
 
-        <WhyChooseUs />
+        <WhyChooseAlaska />
+
+        <CompanyHighlights />
 
         <Certifications />
 
@@ -34,7 +39,13 @@ export default function Home() {
 
         <VisionMission />
 
-        <ContactSection />
+        <section id="rfq">
+  <RFQForm />
+</section>
+
+        <section id="contact">
+  <ContactSection />
+</section>
         
 
       </main>

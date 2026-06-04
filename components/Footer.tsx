@@ -2,41 +2,106 @@ export default function Footer() {
   return (
     <footer className="bg-slate-950 text-white">
 
-      <div className="max-w-7xl mx-auto px-6 py-20">
+      {/* Certification Strip */}
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+      <div className="border-b border-slate-800">
+
+        <div className="max-w-7xl mx-auto px-6 py-4">
+
+          <div className="flex flex-wrap justify-center gap-8 text-sm text-slate-300">
+
+            <span>WHO GMP</span>
+            <span>EU GMP</span>
+            <span>PIC/S GMP</span>
+            <span>ISO Certified</span>
+            <span>Pharmexcil Member</span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      {/* Main Footer */}
+
+      <div className="max-w-7xl mx-auto px-6 py-16">
+
+        <div className="grid md:grid-cols-4 gap-12">
 
           {/* Company */}
 
           <div>
 
-            <h3 className="text-2xl font-bold mb-6">
-              Alaska Mediscience
-            </h3>
+            <img
+              src="/logo.png"
+              alt="Alaska Mediscience"
+              className="h-16 mb-6"
+            />
 
             <p className="text-slate-400 leading-relaxed">
-              Pharmaceutical exporter and contract manufacturing partner
-              serving Africa, CIS, Middle East, Southeast Asia and LATAM
-              markets through WHO GMP, EU GMP and PIC/S compliant facilities.
+              Alaska Mediscience Private Limited is a
+              pharmaceutical exporter and manufacturing
+              partner delivering high-quality healthcare
+              products to international markets.
             </p>
+
+            <div className="mt-6 text-sm text-slate-400">
+
+              <div>Ahmedabad, Gujarat, India</div>
+
+              <div className="mt-2">
+                exports@alaskamediscience.com
+              </div>
+
+            </div>
 
           </div>
 
-          {/* Services */}
+          {/* Quick Links */}
 
           <div>
 
-            <h4 className="font-semibold text-lg mb-6">
-              Services
-            </h4>
+            <h3 className="font-semibold text-lg mb-5">
+              Quick Links
+            </h3>
 
             <ul className="space-y-3 text-slate-400">
 
-              <li>Contract Manufacturing</li>
-              <li>Private Label Manufacturing</li>
-              <li>Pharmaceutical Exports</li>
-              <li>Regulatory Support</li>
-              <li>Product Registration</li>
+              <li>
+                <a href="/about" className="hover:text-white">
+                  About Us
+                </a>
+              </li>
+
+              <li>
+                <a href="/product-catalogue" className="hover:text-white">
+                  Product Catalogue
+                </a>
+              </li>
+
+              <li>
+                <a href="/contract-manufacturing" className="hover:text-white">
+                  Contract Manufacturing
+                </a>
+              </li>
+
+              <li>
+                <a href="/certifications" className="hover:text-white">
+                  Certifications
+                </a>
+              </li>
+
+              <li>
+                <a href="/export-markets" className="hover:text-white">
+                  Global Presence
+                </a>
+              </li>
+
+              <li>
+                <a href="/#contact" className="hover:text-white">
+                  Contact
+                </a>
+              </li>
 
             </ul>
 
@@ -46,15 +111,16 @@ export default function Footer() {
 
           <div>
 
-            <h4 className="font-semibold text-lg mb-6">
+            <h3 className="font-semibold text-lg mb-5">
               Therapeutic Areas
-            </h4>
+            </h3>
 
             <ul className="space-y-3 text-slate-400">
 
               <li>Anti-Infectives</li>
-              <li>Cardiac & Diabetic</li>
-              <li>Gastrointestinal</li>
+              <li>Cardiology</li>
+              <li>Gastroenterology</li>
+              <li>Neurology</li>
               <li>Respiratory</li>
               <li>Nutraceuticals</li>
 
@@ -62,33 +128,33 @@ export default function Footer() {
 
           </div>
 
-          {/* Contact */}
+          {/* Business Enquiries */}
 
           <div>
 
-            <h4 className="font-semibold text-lg mb-6">
-              Contact
-            </h4>
+            <h3 className="font-semibold text-lg mb-5">
+              Business Enquiries
+            </h3>
 
-            <div className="space-y-4 text-slate-400">
+            <p className="text-slate-400 mb-5">
+              Looking for pharmaceutical products,
+              private label manufacturing or export
+              opportunities?
+            </p>
 
-              <p>
-                📧 mkumarr@alaskamediscience.com
-              </p>
+            <a
+              href="/#contact"
+              className="inline-flex bg-emerald-600 hover:bg-emerald-700 px-5 py-3 rounded-xl font-medium transition"
+            >
+              Request RFQ
+            </a>
 
-              <p>
-                📞 +91 8200671506
-              </p>
+            <div className="mt-6 text-slate-400 text-sm">
 
-              <p>
-                A-901 Titanium Business Park,
-                <br />
-                Makarba,
-                <br />
-                Ahmedabad - 380051,
-                <br />
-                Gujarat, India
-              </p>
+              <div>Export Documentation Support</div>
+              <div>Private Label Manufacturing</div>
+              <div>Contract Manufacturing</div>
+              <div>Regulatory Assistance</div>
 
             </div>
 
@@ -96,24 +162,21 @@ export default function Footer() {
 
         </div>
 
-        <div className="border-t border-slate-800 mt-16 pt-8">
+      </div>
 
-          <div className="flex flex-col md:flex-row justify-between items-center gap-4">
+      {/* Bottom Bar */}
 
-            <p className="text-slate-500 text-sm">
-              © {new Date().getFullYear()} Alaska Mediscience Private Limited.
-              All Rights Reserved.
-            </p>
+      <div className="border-t border-slate-800">
 
-            <div className="flex gap-4 text-sm text-slate-500">
+        <div className="max-w-7xl mx-auto px-6 py-6 flex flex-col md:flex-row justify-between items-center gap-4">
 
-              <span>WHO GMP</span>
-              <span>EU GMP</span>
-              <span>PIC/S GMP</span>
-              <span>Pharmexcil</span>
+          <div className="text-slate-500 text-sm">
+            © 2026 Alaska Mediscience Private Limited.
+            All Rights Reserved.
+          </div>
 
-            </div>
-
+          <div className="text-slate-500 text-sm">
+            Pharmaceutical Exporter • Contract Manufacturing • Private Label Partner
           </div>
 
         </div>
