@@ -1,7 +1,12 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+
 import "./globals.css";
+
 import GoogleAnalytics from "@/components/GoogleAnalytics";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
+import WhatsAppButton from "@/components/WhatsAppButton";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -39,7 +44,11 @@ export const metadata: Metadata = {
     "pharmaceutical exports latam",
   ],
 
-  authors: [{ name: "Alaska Mediscience Private Limited" }],
+  authors: [
+    {
+      name: "Alaska Mediscience Private Limited",
+    },
+  ],
 
   creator: "Alaska Mediscience Private Limited",
 
@@ -51,8 +60,11 @@ export const metadata: Metadata = {
       "WHO GMP, EU GMP and PIC/S GMP compliant pharmaceutical exporter serving Africa, CIS, Middle East, LATAM and Southeast Asia.",
 
     url: "https://www.alaskamediscience.com",
+
     siteName: "Alaska Mediscience",
+
     locale: "en_US",
+
     type: "website",
   },
 
@@ -64,16 +76,33 @@ export const metadata: Metadata = {
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable}`}
     >
-      <body className="min-h-full flex flex-col"><GoogleAnalytics />
-      {children}
+      <body className="min-h-screen flex flex-col">
+
+        {/* Google Analytics */}
+        <GoogleAnalytics />
+
+        {/* Global Navbar */}
+        <Navbar />
+
+        {/* Page Content */}
+        <main className="flex-1">
+          {children}
+        </main>
+
+        {/* Global Footer */}
+        <Footer />
+
+        {/* Global WhatsApp Button */}
+        <WhatsAppButton />
+
       </body>
     </html>
   );

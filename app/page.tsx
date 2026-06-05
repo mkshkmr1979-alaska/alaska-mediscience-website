@@ -17,9 +17,7 @@ import RFQForm from "@/components/RFQForm";
 export default function Home() {
   return (
     <>
-      <Navbar />
-
-      <main>
+            <main>
 
         <Hero />
 
@@ -45,7 +43,7 @@ export default function Home() {
 
         <section id="contact">
   <ContactSection />
-</section>
+</section>  
         
 
       </main>
