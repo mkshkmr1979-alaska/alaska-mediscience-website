@@ -53,9 +53,7 @@ const certifications = [
 export default function CertificationsPage() {
   return (
     <>
-      <Navbar />
-
-      {/* HERO */}
+         {/* HERO */}
 
       <section className="relative overflow-hidden bg-gradient-to-br from-blue-950 via-blue-900 to-slate-900 text-white py-28">
 

@@ -91,7 +91,7 @@ export default function ManufacturingExcellence() {
           <div className="text-center bg-slate-50 rounded-3xl p-8">
 
             <h3 className="text-4xl font-bold text-blue-900">
-              WHO GMP
+              WHO GMP & EU GMP
             </h3>
 
             <p className="mt-3 text-slate-600">

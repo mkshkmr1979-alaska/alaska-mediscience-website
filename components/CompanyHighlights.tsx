@@ -5,15 +5,15 @@ export default function CompanyHighlights() {
       label: "Established",
     },
     {
-      number: "1000+",
+      number: "500+",
       label: "Formulations",
     },
     {
-      number: "20+",
+      number: "18+",
       label: "Countries Served",
     },
     {
-      number: "WHO GMP",
+      number: "WHO GMP & EU GMP",
       label: "Compliant Manufacturing",
     },
     {
@@ -24,7 +24,7 @@ export default function CompanyHighlights() {
 
   return (
     <section className="bg-white py-16 border-b">
-      <div className="max-w-7xl mx-auto px-6">
+      <div className="max-w-6xl mx-auto px-6">
 
         <div className="grid grid-cols-2 md:grid-cols-5 gap-8">
 

@@ -14,9 +14,7 @@ export const metadata: Metadata = {
 export default function PrivateLabelPage() {
   return (
     <>
-      <Navbar />
-
-      <main>
+          <main>
 
         {/* Hero Section */}
 

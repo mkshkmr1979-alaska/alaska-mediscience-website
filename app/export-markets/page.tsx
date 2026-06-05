@@ -45,9 +45,7 @@ const regions = [
 export default function ExportMarketsPage() {
   return (
     <>
-      <Navbar />
-
-      {/* HERO */}
+         {/* HERO */}
 
       <section className="bg-gradient-to-br from-blue-950 via-blue-900 to-slate-900 text-white py-28">
 

@@ -11,9 +11,7 @@ import TechnicalTeam from "../../components/TechnicalTeam";
 export default function ManufacturingCapabilitiesPage() {
   return (
     <>
-      <Navbar />
-
-      <ManufacturingHero />
+          <ManufacturingHero />
 
       <FacilityGallery />
 

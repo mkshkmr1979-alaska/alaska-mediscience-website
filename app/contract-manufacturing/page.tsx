@@ -97,9 +97,7 @@ export default function ContractManufacturing() {
 
   return (
     <>
-      <Navbar />
-
-      {/* Hero Section */}
+          {/* Hero Section */}
 
       <section className="bg-gradient-to-r from-blue-900 to-emerald-700 text-white py-24">
         <div className="max-w-7xl mx-auto px-6 text-center">

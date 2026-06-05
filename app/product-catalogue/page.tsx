@@ -41,9 +41,7 @@ export default function ProductCataloguePage() {
 
   return (
     <>
-      <Navbar />
-
-      {/* Hero */}
+         {/* Hero */}
 
       <section className="bg-gradient-to-br from-blue-900 to-slate-900 text-white py-24">
 

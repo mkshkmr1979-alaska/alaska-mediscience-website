@@ -49,7 +49,7 @@ export default function Hero() {
 
               <div>
                 <h3 className="text-3xl font-bold text-emerald-400">
-                  1000+
+                  500+
                 </h3>
                 <p className="text-slate-400 text-sm">
                   Formulations
