@@ -264,7 +264,6 @@ export default function CertificationsPage() {
 
       </section>
 
-      <Footer />
-    </>
+       </>
   );
 }

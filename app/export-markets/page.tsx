@@ -280,7 +280,6 @@ export default function ExportMarketsPage() {
 
       </section>
 
-      <Footer />
-    </>
+        </>
   );
 }

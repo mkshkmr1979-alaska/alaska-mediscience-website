@@ -208,7 +208,6 @@ export default function AboutPage() {
 
       </section>
 
-      <Footer />
-    </>
+          </>
   );
 }

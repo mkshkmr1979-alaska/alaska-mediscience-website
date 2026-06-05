@@ -274,9 +274,7 @@ export default function ContractManufacturing() {
         </div>
       </section>
 
-      <Footer />
-
-      <WhatsAppButton />
+           <WhatsAppButton />
     </>
   );
 }

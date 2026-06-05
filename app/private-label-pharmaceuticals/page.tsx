@@ -228,9 +228,7 @@ export default function PrivateLabelPage() {
 
       </main>
 
-      <Footer />
-
-      <WhatsAppButton />
+         <WhatsAppButton />
     </>
   );
 }
